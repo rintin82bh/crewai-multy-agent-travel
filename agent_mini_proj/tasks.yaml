@@ -1,0 +1,15 @@
+tasks:
+  - name: Research Attractions
+    description: Find top attractions, restaurants, and hotels for the destination.
+    expected_output: A list of at least 10 attractions, 5 restaurants, and 3 hotels.
+    tools: [SerperWebSearchTool]
+
+  - name: Plan Itinerary
+    description: Organize attractions into a day-by-day schedule.
+    expected_output: A JSON or markdown daily schedule with timing and travel distances.
+    tools: [GoogleMapsAPI]
+
+  - name: Analyze Budget
+    description: Review itinerary and adjust based on the user's budget.
+    expected_output: Adjusted itinerary with total estimated cost per day.
+    tools: [CurrencyConverterAPI]
